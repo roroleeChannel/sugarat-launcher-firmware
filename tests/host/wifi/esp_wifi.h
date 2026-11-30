@@ -1,0 +1,9 @@
+#pragma once
+#include "esp_err.h"
+typedef struct { int rssi; } wifi_ap_record_t;
+enum {
+    WIFI_REASON_AUTH_FAIL, WIFI_REASON_MIC_FAILURE, WIFI_REASON_4WAY_HANDSHAKE_TIMEOUT,
+    WIFI_REASON_HANDSHAKE_TIMEOUT, WIFI_REASON_NO_AP_FOUND, WIFI_REASON_NO_AP_FOUND_W_COMPATIBLE_SECURITY,
+    WIFI_REASON_NO_AP_FOUND_IN_AUTHMODE_THRESHOLD, WIFI_REASON_NO_AP_FOUND_IN_RSSI_THRESHOLD
+};
+esp_err_t esp_wifi_sta_get_ap_info(wifi_ap_record_t *ap);

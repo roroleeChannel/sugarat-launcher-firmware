@@ -1,0 +1,8 @@
+{
+  "launcher": true,
+  "productId": 25,
+  "firmware": "build/SDGOODS_LAUNCHER.bin",
+  "filename": "SDGOODS_LAUNCHER-1.1.13.bin",
+  "changelog": "Fix on-device Wi-Fi setup failing when reconnecting to the same network after a scan refresh. Keep saved Wi-Fi passwords out of the password input when selecting a network.",
+  "storage": "cloudflare"
+}

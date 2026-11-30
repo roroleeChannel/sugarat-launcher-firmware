@@ -1,0 +1,12 @@
+The filtered catalog publishes its first usable page and validates thumbnail metadata.
+A cover reuses the CDN connection opened with HEAD and reconnects after a stale connection.
+Virtual-hosted S3 covers use CloudFront without changing paths or queries; R2 and other hosts are unchanged.
+Download codes preserve leading zeroes; timing records retries and bytes replayed by the server.
+Firmware downloads preserve R2 URLs and retry the original S3 URL if CloudFront rejects the initial request.
+A waiting update check cancels before its response and the next detail request starts separately.
+A CDN connection that finishes after the catalog is released and covers load normally.
+A successful download-code lookup returns without fetching the cover.
+A pending RGB565 cover is rendered without JPEG decoding; URL changes preserve hits and content changes miss.
+Rejected links and pre-download cancellation preserve slots; begun failures abort once.
+An install preempts an update check, but yielding a check cannot cancel an install.
+The running play install exposes a single sequence and retains its result after completion.
